@@ -1069,6 +1069,37 @@ MonoBehaviour:
     solMoral: -10
     solMemnuniyet: -15
     solzaman: 5
+  - konusan: emre
+    soru: " Oyun motorunu untiyden unreale ge\xE7irelim mi"
+    sagPara: 25
+    sagMoral: -15
+    sagMemnuniyet: 20
+    sagzaman: -30
+    solPara: 0
+    solMoral: 5
+    solMemnuniyet: 0
+    solzaman: 0
+  - konusan: zeynep
+    soru: "Oyuncular bug \u015Fik\xE2yet ediyor, g\xFCncellemeyi erkene alal\u0131m
+      m\u0131?"
+    sagPara: -5
+    sagMoral: -10
+    sagMemnuniyet: 15
+    sagzaman: -10
+    solPara: 0
+    solMoral: 5
+    solMemnuniyet: -15
+    solzaman: 0
+  - konusan: can
+    soru: "M\xFCzik i\xE7in orkestra kiralayal\u0131m m\u0131?"
+    sagPara: -30
+    sagMoral: 5
+    sagMemnuniyet: 15
+    sagzaman: -5
+    solPara: 0
+    solMoral: -5
+    solMemnuniyet: -5
+    solzaman: 0
   soruText: {fileID: 457855516}
   paraText: {fileID: 353299482}
   moralText: {fileID: 214481698}
