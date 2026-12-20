@@ -18,6 +18,7 @@ public class OyunYonetici:MonoBehaviour
     public List<Kart> kartlar;
     public TMP_Text soruText, paraText, moralText, zamanText, memnuniyetText;
     bool oyunBitti = false;
+    int skor = 0;
     public GameObject yenidenbutton;
 
     int para = 100, moral =100, zaman =100 , memnuniyet =100;
@@ -31,6 +32,7 @@ public class OyunYonetici:MonoBehaviour
     public void Sec(bool sag)
     {
         if (oyunBitti) return;
+        skor++;
         Kart k = kartlar[sira];
         if (sag)
         {
@@ -58,7 +60,7 @@ public class OyunYonetici:MonoBehaviour
         {
             oyunBitti=true;
             yenidenbutton.SetActive(true);
-            soruText.text = "Stüdyo Battı!";
+            soruText.text = "Stüdyo Battı!\n"+ skor +" kart dayandın" ;
         }
         
    
