@@ -1050,6 +1050,9 @@ MonoBehaviour:
     solMoral: -15
     solMemnuniyet: -5
     solzaman: 0
+    sagKod: -10
+    solKod: 0
+    bug: 0
   - konusan: kaan
     soru: "yay\u0131nc\u0131 acele ediyo erken yay\u0131nlayal\u0131m m\u0131"
     sagPara: 15
@@ -1060,6 +1063,9 @@ MonoBehaviour:
     solMoral: 10
     solMemnuniyet: -5
     solzaman: 15
+    sagKod: -30
+    solKod: 0
+    bug: 0
   - konusan: mert
     soru: testlere 1 hafta daha verelim mi
     sagPara: -10
@@ -1070,6 +1076,9 @@ MonoBehaviour:
     solMoral: -10
     solMemnuniyet: -15
     solzaman: 5
+    sagKod: 0
+    solKod: -20
+    bug: 0
   - konusan: emre
     soru: " Oyun motorunu untiyden unreale ge\xE7irelim mi"
     sagPara: 25
@@ -1080,6 +1089,9 @@ MonoBehaviour:
     solMoral: 5
     solMemnuniyet: 0
     solzaman: 0
+    sagKod: 0
+    solKod: 0
+    bug: 0
   - konusan: zeynep
     soru: "Oyuncular bug \u015Fik\xE2yet ediyor, g\xFCncellemeyi erkene alal\u0131m
       m\u0131?"
@@ -1091,6 +1103,9 @@ MonoBehaviour:
     solMoral: 5
     solMemnuniyet: -15
     solzaman: 0
+    sagKod: 0
+    solKod: 0
+    bug: 0
   - konusan: can
     soru: "M\xFCzik i\xE7in orkestra kiralayal\u0131m m\u0131?"
     sagPara: -30
@@ -1101,6 +1116,36 @@ MonoBehaviour:
     solMoral: -5
     solMemnuniyet: -5
     solzaman: 0
+    sagKod: 0
+    solKod: 0
+    bug: 0
+  - konusan: test ekibi
+    soru: "Oyun a\xE7\u0131l\u0131\u015Fta \xE7\xF6k\xFCyor! Gece mesaisiyle d\xFCzeltelim
+      mi?"
+    sagPara: 0
+    sagMoral: -15
+    sagMemnuniyet: 10
+    sagzaman: -10
+    solPara: 0
+    solMoral: 0
+    solMemnuniyet: -20
+    solzaman: 0
+    sagKod: 20
+    solKod: -5
+    bug: 1
+  - konusan: selin ik
+    soru: "Stajyer bir yaz\u0131l\u0131mc\u0131 alal\u0131m m\u0131?"
+    sagPara: -10
+    sagMoral: 10
+    sagMemnuniyet: 0
+    sagzaman: 10
+    solPara: 0
+    solMoral: 0
+    solMemnuniyet: 0
+    solzaman: -5
+    sagKod: 10
+    solKod: -5
+    bug: 0
   soruText: {fileID: 457855516}
   paraText: {fileID: 353299482}
   moralText: {fileID: 214481698}

@@ -10,7 +10,9 @@ public class Kart
     public string soru;
     public int sagPara, sagMoral, sagMemnuniyet, sagzaman;
     public int solPara, solMoral, solMemnuniyet, solzaman;
-
+    public int sagKod;
+    public int solKod;
+    public bool bug;
 }
 
 public class OyunYonetici:MonoBehaviour
@@ -19,6 +21,7 @@ public class OyunYonetici:MonoBehaviour
     public TMP_Text soruText, paraText, moralText, zamanText, memnuniyetText;
     bool oyunBitti = false;
     int skor = 0;
+    int kodKalitesi = 100;
     public GameObject yenidenbutton;
 
     int para = 100, moral =100, zaman =100 , memnuniyet =100;
@@ -40,6 +43,7 @@ public class OyunYonetici:MonoBehaviour
             moral += k.sagMoral;
             memnuniyet += k.sagMemnuniyet;
             zaman += k.sagzaman;
+            kodKalitesi += k.sagKod;
         }
         else
         {
@@ -47,13 +51,14 @@ public class OyunYonetici:MonoBehaviour
             moral += k.solMoral;
             memnuniyet += k.solMemnuniyet;
             zaman += k.solzaman;
+            kodKalitesi += k.solKod;
         }
         int yeni;
         do
         {
             yeni = Random.Range(0, kartlar.Count);
         }
-        while (yeni == sira);
+        while (yeni == sira || (kartlar[yeni].bug && kodKalitesi>=50));
         sira = yeni;
         Goster();
         if (para<=0 || moral<=0 || memnuniyet<=0 || zaman<=0)
@@ -75,6 +80,7 @@ public class OyunYonetici:MonoBehaviour
     public void YenidenBasla()
     {
         yenidenbutton.SetActive(false);
+        kodKalitesi = 100;
         skor = 0;
         para = 100;
         moral = 100;
