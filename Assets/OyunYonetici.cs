@@ -59,8 +59,14 @@ public class OyunYonetici:MonoBehaviour
         if (para<=0 || moral<=0 || memnuniyet<=0 || zaman<=0)
         {
             oyunBitti=true;
+            int rekor = PlayerPrefs.GetInt("rekor", 0);
+            if (skor > rekor)
+            {
+                rekor = skor;
+                PlayerPrefs.SetInt("rekor", rekor);
+            }
             yenidenbutton.SetActive(true);
-            soruText.text = "Stüdyo Battı!\n"+ skor +" kart dayandın" ;
+            soruText.text = "Stüdyo Battı!\n"+ skor +" kart dayandın\nRekor: " +rekor;
         }
         
    
@@ -69,6 +75,7 @@ public class OyunYonetici:MonoBehaviour
     public void YenidenBasla()
     {
         yenidenbutton.SetActive(false);
+        skor = 0;
         para = 100;
         moral = 100;
         memnuniyet = 100;
