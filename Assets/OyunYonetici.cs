@@ -1,6 +1,7 @@
 using UnityEngine;
 using TMPro;
 using System.Collections.Generic;
+using JetBrains.Annotations;
 
 [System.Serializable]
 public class Kart
@@ -17,12 +18,14 @@ public class OyunYonetici:MonoBehaviour
     public List<Kart> kartlar;
     public TMP_Text soruText, paraText, moralText, zamanText, memnuniyetText;
     bool oyunBitti = false;
+    public GameObject yenidenbutton;
 
     int para = 100, moral =100, zaman =100 , memnuniyet =100;
     int sira = 0;
 
     private void Start()
     {
+        yenidenbutton.SetActive(false);
         Goster();
     }
     public void Sec(bool sag)
@@ -48,10 +51,23 @@ public class OyunYonetici:MonoBehaviour
         if (para<=0 || moral<=0 || memnuniyet<=0 || zaman<=0)
         {
             oyunBitti=true;
+            yenidenbutton.SetActive(true);
             soruText.text = "Stüdyo Battı!";
         }
+        
    
-   
+
+    }
+    public void YenidenBasla()
+    {
+        yenidenbutton.SetActive(false);
+        para = 100;
+        moral = 100;
+        memnuniyet = 100;
+        zaman = 100;
+        sira = 0;
+        oyunBitti = false;
+        Goster() ;
 
     }
     void Goster()
