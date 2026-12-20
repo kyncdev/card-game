@@ -19,6 +19,7 @@ public class KartSurukle : MonoBehaviour, IDragHandler, IEndDragHandler
         rt.anchoredPosition += new Vector2(e.delta.x / canvas.scaleFactor, 0);
         float fark = rt.anchoredPosition.x - baslangic.x;
         rt.rotation=Quaternion .Euler(0,0, -fark* 0.05f);
+        yonetici.Onizle(transform.localPosition.x);
     }
     public void OnEndDrag(PointerEventData e)
     {
@@ -28,5 +29,6 @@ public class KartSurukle : MonoBehaviour, IDragHandler, IEndDragHandler
 
         rt.anchoredPosition = baslangic;
         rt.rotation = Quaternion.identity;
+        yonetici.Onizle(0);
             }
 }

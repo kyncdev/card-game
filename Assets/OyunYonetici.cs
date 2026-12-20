@@ -76,6 +76,23 @@ public class OyunYonetici:MonoBehaviour
         Goster() ;
 
     }
+    public void Onizle(float fark)
+    {
+        Kart k = kartlar[sira];
+        bool sag = fark > 0;
+        bool goster = Mathf.Abs(fark) > 50;
+
+        Boya(paraText, goster ? (sag ? k.sagPara : k.solPara) : 0);
+        Boya(moralText,goster ? (sag ? k.sagMoral: k.solMoral) : 0);
+        Boya(memnuniyetText, goster ? (sag ? k.sagMemnuniyet : k.solMemnuniyet) : 0);
+        Boya(zamanText, goster?(sag ? k.sagzaman : k.solzaman) : 0);
+            }
+    void Boya(TMP_Text t ,int deger)
+    {
+        if (deger > 0) t.color = Color.green;
+        else if (deger<0 ) t.color = Color.red;
+        else t.color = Color.white;
+    }
     void Goster()
     {
         Kart k= kartlar[sira];
