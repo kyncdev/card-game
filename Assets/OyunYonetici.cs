@@ -46,7 +46,13 @@ public class OyunYonetici:MonoBehaviour
             memnuniyet += k.solMemnuniyet;
             zaman += k.solzaman;
         }
-        sira = (sira + 1) % kartlar.Count;
+        int yeni;
+        do
+        {
+            yeni = Random.Range(0, kartlar.Count);
+        }
+        while (yeni == sira);
+        sira = yeni;
         Goster();
         if (para<=0 || moral<=0 || memnuniyet<=0 || zaman<=0)
         {
